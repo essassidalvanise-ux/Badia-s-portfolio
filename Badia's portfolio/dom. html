@@ -1,0 +1,115 @@
+<!-- Skills Section -->
+<section id="my-skills">
+  <h2>Skills</h2>
+  <p>Things that I'm good at.</p>
+  <div class="skill-container">
+    <div class="skill">
+      <span>HTML</span>
+      <div class="skill-bar html"></div>
+    </div>
+    <div class="skill">
+      <span>CSS</span>
+      <div class="skill-bar css"></div>
+    </div>
+    <div class="skill">
+      <span>Photoshop</span>
+      <div class="skill-bar photoshop"></div>
+    </div>
+    <div class="skill">
+      <span>SEO</span>
+      <div class="skill-bar seo"></div>
+    </div>
+    <div class="skill">
+      <span>Writing</span>
+      <div class="skill-bar writing"></div>
+    </div>
+  </div>
+</section>
+
+
+/* === Scoped Skills Section Styles === */
+#my-skills {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+#my-skills .skill-container {
+  margin-top: 20px;
+  text-align: left;
+}
+
+#my-skills .skill {
+  margin-bottom: 15px;
+}
+
+#my-skills .skill span {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+#my-skills .skill-bar {
+  height: 20px;
+  background-color: #eee;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+#my-skills .skill-bar::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%;
+  border-radius: 4px;
+  animation: growBar 2s ease forwards;
+}
+
+/* Skill-specific colors and widths */
+#my-skills .skill-bar.html::before {
+  width: 70%;
+  background-color: #e44d26;
+}
+
+#my-skills .skill-bar.css::before {
+  width: 60%;
+  background-color: #264de4;
+}
+
+#my-skills .skill-bar.photoshop::before {
+  width: 40%;
+  background-color: #2b8be4;
+}
+
+#my-skills .skill-bar.seo::before {
+  width: 75%;
+  background-color: #4caf50;
+}
+
+#my-skills .skill-bar.writing::before {
+  width: 60%;
+  background-color: #f1c40f;
+}
+
+/* Animation */
+@keyframes growBar {
+  0% { width: 0; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
